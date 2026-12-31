@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Nom] | Cuisines, plombier électricien à Unverre</title>
+<meta name="description" content="Eddy BIENVENU, artisan cuisiniste et plombier-électricien à Unverre et dans un rayon de 100 km. Demandez un devis.">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Eddy BIENVENU",
+  "telephone": "+33760957763",
+  "email": "[adresse]",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Unverre",
+    "postalCode": "28160",
+    "addressCountry": "FR"
+  },
+  "areaServed": "Unverre 100km",
+  "description": "Cuisines, plomberie et électricité pour les particuliers"
+}
+</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <a class="marque" href="#accueil">[Nom]</a>
+  <button class="menu-bouton" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu principal">
+    <a href="#services">Services</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#deroulement">Déroulement</a>
+    <a href="#zone">Zone</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="bouton" href="tel:+33760957763">Appeler</a>
+</header>
+
+<main id="contenu">
+<section id="accueil" class="accueil">
+  <div class="visuel">
+    <img src="images/accueil.svg" alt="Cuisine aménagée par [Nom]" width="1600" height="1000" fetchpriority="high">
+  </div>
+    <div class="accroche">
+      <h1>Votre nouvelle cuisine, posée et raccordée par un seul artisan</h1>
+      <p>Cuisines, plomberie et électricité à [Ville] et aux alentours.</p>
+      <p class="actions">
+        <a class="bouton" href="#contact">Demander un devis</a> 
+        <a class="bouton secondaire" href="#realisations">Voir les réalisations</a>
+      </p>
+    </div>
+</section>
+
+<section id="services">
+  <h2>Ce que je fais pour vous</h2>
+  <article class="service-phare apparait">
+    <h3>Cuisines</h3>
+    <p>De la prise de mesures à la pose : meubles, eau et électricité coordonnés. [À COMPLÉTER : conception, plans, plan de travail, électroménager]</p>
+    <!-- Seulement avec l'accord écrit de l'enseigne : <p>Partenaire [Meuble Couloir]</p> -->
+    <a href="#contact">Parler de ma cuisine</a>
+  </article>
+  <div class="services">
+    <article class="apparait"><h3>Plomberie</h3><p>[À COMPLÉTER : dépannage, salle de bains, chauffe-eau…]</p></article>
+    <article class="apparait"><h3>Électricité</h3><p>[À COMPLÉTER : rénovation, mise aux normes, éclairage…]</p></article>
+  </div>
+</section>
+
+<section id="realisations">
+  <h2>Réalisations</h2>
+  <div class="galerie">
+    <button class="photo apparait"><img src="images/cuisine-1.svg" alt="[Décrire la cuisine 1]" width="1200" height="800" loading="lazy"></button>
+    <button class="photo apparait"><img src="images/cuisine-2.svg" alt="[Décrire la cuisine 2]" width="1200" height="800" loading="lazy"></button>
+    <button class="photo apparait"><img src="images/cuisine-3.svg" alt="[Décrire la cuisine 3]" width="1200" height="800" loading="lazy"></button>
+  </div>
+  <h3>Avant et après</h3>
+  <div class="comparateur">
+    <img src="images/apres.svg" alt="La cuisine après travaux" width="1200" height="800" loading="lazy">
+    <img class="avant" src="images/avant.svg" alt="La cuisine avant travaux" width="1200" height="800" loading="lazy">
+    <span class="etiquette">Avant</span><span class="etiquette droite">Après</span>
+    <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après">
+  </div>
+</section>
+
+<section id="deroulement">
+  <h2>Comment ça se passe</h2>
+  <ol class="etapes">
+    <li class="apparait"><h3>Contact</h3><p>Vous appelez ou écrivez et décrivez votre projet.</p></li>
+    <li class="apparait"><h3>Visite</h3><p>Je viens voir les lieux et prendre les mesures.</p></li>
+    <li class="apparait"><h3>Devis</h3><p>Vous recevez un devis écrit et détaillé.</p></li>
+    <li class="apparait"><h3>Travaux</h3><p>Après votre accord, nous fixons les dates.</p></li>
+  </ol>
+</section>
+
+<!-- AVIS : retirer "hidden" uniquement avec de vrais avis et l'accord des clients -->
+<section id="avis" hidden>
+  <h2>Avis clients</h2>
+  <blockquote><p>[Texte exact de l'avis]</p><footer>[Prénom, commune, date]</footer></blockquote>
+</section>
+
+<section id="zone">
+  <h2>Zone d'intervention</h2>
+  <p>Basé à [Ville], j'interviens dans un rayon de [rayon] km.</p>
+  <p>Communes : [À COMPLÉTER]</p>
+</section>
+
+<section id="contact">
+  <h2>Demander un devis</h2>
+  <p>Par téléphone : <a href="tel:+33760957763">07 60 95 77 63</a>. Par e-mail : <a href="mailto:contact@example.com">[adresse]</a>.</p>
+  <form id="formulaire" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="bd55783f-df90-49bc-9bf1-0b6300eb0188">
+    <input type="checkbox" name="botcheck" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Nom <input name="name" autocomplete="name" required></label>
+    <label>Téléphone <input name="phone" type="tel" autocomplete="tel" required></label>
+    <label>E-mail <input name="email" type="email" autocomplete="email" required></label>
+    <label>Message <textarea name="message" rows="5" required></textarea></label>
+    <p>Ces informations servent uniquement à répondre à votre demande. <a href="confidentialite.html">Confidentialité</a></p>
+    <button class="bouton">Envoyer ma demande</button>
+    <p id="etat" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer class="pied">
+  <p>Eddy BIENVENU, SIRET [À COMPLÉTER]. Assurance décennale : [assureur, n° de contrat]</p>
+  <p><a href="mentions-legales.html">Mentions légales</a> <a href="confidentialite.html">Confidentialité</a></p>
+</footer>
+
+<dialog id="visionneuse" aria-label="Photo agrandie"><button autofocus>Fermer</button><img alt=""></dialog>
+<script src="script.js" defer></script>
+</body>
+</html>
